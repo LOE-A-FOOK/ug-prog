@@ -1,18 +1,16 @@
 #include <stdio.h>
 
-void	ft_print_number_len(int number){
-	int	len;
+void ft_print_number_len(int number){
+	long n;
+	int	length;
 
-	len = 0;
-	if (number == 0)
-		len = 1;
-	else{
-		if (number < 0)
-			number = -(number + 1);
-		while (number > 0){
-			len++;
-			number = number / 10;
-		}
+	n = number;
+	length = 1;
+	if (n < 0)
+		n = -n;
+	while (n >= 10){
+		n /= 10;
+		length++;
 	}
-	printf("%d\n", len);
+	printf("%d\n", length);
 }
