@@ -17,22 +17,19 @@ int main(void){
     delta = (double)(b * b - 4 * a * c);
     printf("Delta = %.0f\n", delta);
 
-    if (delta > 0)
-    {
+    if (delta > 0){
         x1 = (-b - sqrt(delta)) / (2.0 * a);
         x2 = (-b + sqrt(delta)) / (2.0 * a);
         printf("Il existe 2 solutions\n");
         printf("x1 = %f\n", x1);
         printf("x2 = %f\n", x2);
     }
-    else if (delta == 0)
-    {
+    else if (delta == 0){
         x = -b / (2.0 * a);
         printf("Il existe 1 solution\n");
         printf("x = %f\n", x);
     }
-    else
-    {
+    else{
         printf("Il n'existe aucune solution\n");
     }
 
