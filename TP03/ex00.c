@@ -1,0 +1,14 @@
+int ft_power(int number, int power){
+	int result;
+
+	if (power < 0)
+		return (0);
+	if (power == 0)
+		return (1);
+	result = 1;
+	while (power > 0){
+		result *= number;
+		power--;
+	}
+	return (result);
+}
