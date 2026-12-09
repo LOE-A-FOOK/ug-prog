@@ -1,7 +1,7 @@
 #include <unistd.h>
 
 void ft_print(void){
-    write(1, "La simplicite est la sophistication supreme.\n", 47);
+    write(1, "La simplicite est la sophistication supreme.\n", 44);
 }
 
 void ft_print_more(int number){
