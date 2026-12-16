@@ -22,7 +22,7 @@ void ft_triangle_v2(int number){
 			ft_putnbr_write(i);
 			i++;
 		}
-		write(1, "\n", 1);
+		write(1, "/n", 1);
 		x++;
 	}
 }
