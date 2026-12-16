@@ -23,12 +23,12 @@ void ft_square_one(int x, int y){
 
 	if (x <= 0 || y <= 0)
 		return ;
-	ft_line(x, '0', '-', '0');
+	ft_line(x, 'o', '-', 'o');
 	j = 1;
 	while (j < y - 1){
 		ft_line(x, '|', ' ', '|');
 		j++;
 	}
 	if (y > 1)
-		ft_line(x, '0', '-', '0');
+		ft_line(x, 'o', '-', 'o');
 }
