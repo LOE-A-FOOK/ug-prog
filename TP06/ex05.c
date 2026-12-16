@@ -4,6 +4,8 @@ void ft_array_sort_asc(int tab[], int size){
 	int	tmp;
 
 	i = 0;
+	if (tab == 0 || size <= 1)
+    	return;
 	while (i < size - 1){
 		j = 0;
 		while (j < size - 1 - i){
